@@ -1,0 +1,38 @@
+{
+  "name": "riftbound-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "An independent, deterministic rules engine for Riftbound TCG.",
+  "keywords": [
+    "riftbound",
+    "riftbound-tcg",
+    "tcg",
+    "card-game",
+    "rules-engine",
+    "game-engine",
+    "typescript",
+    "deterministic",
+    "replay",
+    "simulation"
+  ],
+  "repository": "https://github.com/heben750-prog/riftbound-engine",
+  "homepage": "https://github.com/heben750-prog/riftbound-engine",
+  "bugs": "https://github.com/heben750-prog/riftbound-engine/issues",
+  "workspaces": [
+    "packages/core"
+  ],
+  "engines": {
+    "node": "^22.18.0 || ^24.0.0"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "test": "vitest run --no-cache",
+    "typecheck": "tsc -b"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.1",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  }
+}

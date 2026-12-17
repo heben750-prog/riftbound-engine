@@ -1,0 +1,72 @@
+/**
+ * Regenerate by replacing this table with the source's `engineIdAliases`; a drift test
+ * (packages/compiler/tests/engine-id-alias-resolution.test.ts) fails if it no longer matches the JSON.
+ *
+ * IDFIX-4: moved here from packages/compiler/src so that the deck adapter AND the formal validator (packages/deck)
+ * read the SAME table through core's shared identity resolution (riftbound-id-identity.ts). The compiler module
+ * re-exports it, so existing imports keep working. Core stays dependency-free.
+ *
+ * Compiled in (no filesystem read at runtime), so the default deck-adapter path works in bundles too.
+ * Maps a rules-duplicate entityId to the registered engine entityId (exact key only).
+ */
+export const CANONICAL_ENGINE_ID_ALIASES_TABLE: Readonly<Record<string, string>> = Object.freeze({
+  "Agony's Embrace::Legend": "Agony s Embrace::Legend",
+  "Ahri, Inquisitive::Unit": "Ahri Inquisitive::Unit",
+  "Akali, Deadly Weapon::Unit": "Akali Deadly Weapon::Unit",
+  "Akali, Silent::Unit": "Akali Silent::Unit",
+  "Ambessa, Respected and Feared::Unit": "Ambessa Respected and Feared::Unit",
+  "Ambessa, The Wolf::Unit": "Ambessa The Wolf::Unit",
+  "An Offer You Can't Refuse::Spell": "An Offer You Can t Refuse::Spell",
+  "Bandle Scouts' Academy::Battlefield": "Bandle Scouts Academy::Battlefield",
+  "Diana, No Longer Human::Unit": "Diana No Longer Human::Unit",
+  "Dockside Lock-Up::Gear": "Dockside Lock Up::Gear",
+  "Draven, Showboat::Unit": "Draven Showboat::Unit",
+  "Ezreal, Prodigy::Unit": "Ezreal Prodigy::Unit",
+  "Firelights' Hideout::Battlefield": "Firelights Hideout::Battlefield",
+  "Gangplank, Naval::Unit": "Gangplank Naval::Unit",
+  "Grove of the God-Willow::Battlefield": "Grove of the God Willow::Battlefield",
+  "Heisho, Shell of the World::Battlefield": "Heisho Shell of the World::Battlefield",
+  "Hold 'Em::Spell": "Hold Em::Spell",
+  "Hunters' Circle::Battlefield": "Hunters Circle::Battlefield",
+  "Illaoi, Prophet of the Great Kraken::Unit": "Illaoi Prophet of the Great Kraken::Unit",
+  "Irelia, Fervent::Unit": "Irelia Fervent::Unit",
+  "Jayce, Brilliant Inventor::Unit": "Jayce Brilliant Inventor::Unit",
+  "Jayce, Hammer in Hand::Unit": "Jayce Hammer in Hand::Unit",
+  "Jayce, Man of Progress::Unit": "Jayce Man of Progress::Unit",
+  "Jinx, Demolitionist::Unit": "Jinx Demolitionist::Unit",
+  "Kai'Sa, Survivor::Unit": "KaiSa Survivor::Unit",
+  "Kai'Sa::Unit": "Kai Sa::Unit",
+  "Kayle, Justified::Unit": "Kayle Justified::Unit",
+  "Kennen, Keeper of Balance::Unit": "Kennen Keeper of Balance::Unit",
+  "Kennen, Storm of Shuriken::Unit": "Kennen Storm of Shuriken::Unit",
+  "Kha'Zix, Evolving Hunter::Unit": "KhaZix Evolving Hunter::Unit",
+  "Leona, Determined::Unit": "Leona Determined::Unit",
+  "Lux, Crownguard::Unit": "Lux Crownguard::Unit",
+  "Masa, Crashing Thunder::Unit": "Masa Crashing Thunder::Unit",
+  "Mel, Defiant Soul::Unit": "Mel Defiant Soul::Unit",
+  "Mel, Newly Awakened::Unit": "Mel Newly Awakened::Unit",
+  "Morgana, Vindictive::Unit": "Morgana Vindictive::Unit",
+  "Nasus, Ascended::Unit": "Nasus Ascended::Unit",
+  "Nasus, Guardian of Knowledge::Unit": "Nasus Guardian of Knowledge::Unit",
+  "Ol' Poro::Unit": "Ol Poro::Unit",
+  "One-Two Punch::Spell": "One Two Punch::Spell",
+  "Protector's Shield::Gear": "Protector s Shield::Gear",
+  "Renekton, Brute::Unit": "Renekton Brute::Unit",
+  "Renekton, Rage Fueled::Unit": "Renekton Rage Fueled::Unit",
+  "Rengar, Trophy Hunter::Unit": "Rengar Trophy Hunter::Unit",
+  "Riven, Shattered::Unit": "Riven Shattered::Unit",
+  "Sett, Brawler::Unit": "Sett Brawler::Unit",
+  "Shen, Leader of the Kinkou Order::Unit": "Shen Leader of the Kinkou Order::Unit",
+  "Shen, Scourge of Shadows::Unit": "Shen Scourge of Shadows::Unit",
+  "Siren's Song::Spell": "Siren s Song::Spell",
+  "Sona, Harmonious::Unit": "Sona Harmonious::Unit",
+  "Starry-Eyed Songstress::Legend": "Starry Eyed Songstress::Legend",
+  "Swain, Visionary::Unit": "Swain Visionary::Unit",
+  "Tail-Cloaked Matriarch::Unit": "Tail Cloaked Matriarch::Unit",
+  "The Waters' Wage::Spell": "The Waters Wage::Spell",
+  "Tomb-Raider Barbara::Unit": "Tomb Raider Barbara::Unit",
+  "Vi, Destructive::Unit": "Vi Destructive::Unit",
+  "Viktor, Innovator::Unit": "Viktor Innovator::Unit",
+  "Zed, From the Shadows::Unit": "Zed From the Shadows::Unit",
+  "Zed, Without a Sound::Unit": "Zed Without a Sound::Unit",
+});

@@ -1,0 +1,23 @@
+{
+  "name": "@riftbound/core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic Riftbound TCG rules engine core.",
+  "keywords": ["riftbound", "riftbound-tcg", "tcg", "rules-engine", "typescript", "deterministic", "replay"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/heben750-prog/riftbound-engine",
+    "directory": "packages/core"
+  },
+  "homepage": "https://github.com/heben750-prog/riftbound-engine",
+  "bugs": "https://github.com/heben750-prog/riftbound-engine/issues",
+  "files": ["dist"],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./subtitle-identity": "./dist/subtitle-identity.js",
+    "./token-specs": "./dist/token-specs.js"
+  }
+}

@@ -1,0 +1,7 @@
+import type { PrintedRegistration } from "./carddefs.js";
+
+export const subtitleRegistrations: readonly PrintedRegistration[] = [
+  {"entityId":"Jarvan IV, Royal Heir::Unit","name":"Jarvan IV, Royal Heir","profile":"rad","type":"Unit","domains":["Order"],"energy":7,"power":1,"unitMight":7,"equipmentMightBonus":null,"printingIdForText":"rad-133-167","rulesText":"[Assault] (+1 :rb_might: while I'm attacking.)\n[Tank] (I must be assigned combat damage first.)\nWhen I attack, you may move a unit you control to my battlefield.","equipmentEffect":null,"printingIds":["rad-133-167","rad-133a-167"]},
+  {"entityId":"Riven, Deserter::Unit","name":"Riven, Deserter","profile":"rad","type":"Unit","domains":["Chaos"],"energy":5,"power":1,"unitMight":5,"equipmentMightBonus":null,"printingIdForText":"rad-114-167","rulesText":"When another friendly unit becomes exhausted, give me +1 :rb_might: this turn.\nExhaust a friendly unit: Ready a unit. Use this ability only once each turn.","equipmentEffect":null,"printingIds":["rad-114-167","rad-114a-167"]},
+  {"entityId":"Seraphine, Inspiring::Unit","name":"Seraphine, Inspiring","profile":"rad","type":"Unit","domains":["Mind"],"energy":4,"power":1,"unitMight":3,"equipmentMightBonus":null,"printingIdForText":"rad-065-167","rulesText":"[Disarm 2] (When I attack, give an enemy unit here -2 :rb_might: this turn.)\nOnce each turn, when you exhaust three or more friendly units at the same time, you may draw 1.","equipmentEffect":null,"printingIds":["rad-065-167","rad-065a-167"]}
+];
