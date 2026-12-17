@@ -1,6 +1,6 @@
 # Card Coverage
 
-This release uses engine `0.1.0` and rules profile `core-20261009`. Its source pin is `engine-maintenance-20261213` at `949bd57f2d575fef043b53e551836d41595ff0a9`.
+This release uses engine `0.1.0` and rules profile `core-20261009`.
 
 ## Built Registry
 
@@ -22,7 +22,7 @@ Registry membership measures definitions available to the engine. Admission stat
 
 ## Reference Catalogs
 
-The pinned `cards-20261209` data snapshot records **1,390 entities** and **1,665 printings**. The separate `canonical-1110` catalog at the same source pin records **1,103 unique rules entities**, **1,523 unique Riftbound IDs**, and **1,670 printing records**. Printing records can repeat a Riftbound ID. The canonical catalog merges shared Rune entities across its inputs. Neither catalog is bundled.
+A historical data snapshot records **1,390 entities** and **1,665 printings**. A separate canonical catalog from the same engine snapshot records **1,103 unique rules entities**, **1,523 unique Riftbound IDs**, and **1,670 printing records**. Printing records can repeat a Riftbound ID. The canonical catalog merges shared Rune entities across its inputs. Both catalogs are separate from the standalone package.
 
 | Canonical rules entity type | Count |
 | --- | ---: |

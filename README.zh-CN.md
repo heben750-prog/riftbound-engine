@@ -50,7 +50,27 @@ npm run build
 node examples/quickstart.ts
 ```
 
-示例为双方各准备一套 40 张主牌的奥恩牌组，确认所用规则实体均已注册，并通过 `CardLookup` 提供卡牌信息。它以严格准入模式启动双人对决，查询开局时的合法行动，让双方保留起手牌，随后输出回合和阶段。示例还会将行动记录序列化为 JSON，重新读取并回放，再逐步校验状态哈希。传入 `--json` 可将已验证的回放记录写到标准输出。
+以下片段使用完整示例中的 `setup`、`cards` 和 `lookupFrom`。`setup` 为双方各配置一套 40 张主牌的奥恩牌组，并启用双人对决的严格准入模式。`lookupFrom` 根据 `cards` 中的卡牌元数据构建 `CardLookup`。
+
+```ts
+import { createGame, getLegalActions, applyAction, mulberry32, stateHash } from "@riftbound/core";
+
+const rng = mulberry32(setup.seed);
+let state = createGame({ ...setup, cardLookup: lookupFrom(cards) }, rng);
+
+for (let seat = 0; seat < 2; seat++) {
+  const action = getLegalActions(state, state.priorityHolderId)
+    .find(candidate => candidate.type === "mulligan" && candidate.cardInstanceIds.length === 0);
+  if (!action) throw new Error("Expected a legal keep-hand action");
+  const result = applyAction(state, action, rng);
+  if (result.error || result.cancelled) throw new Error(result.error ?? result.cancellationReason);
+  state = result.state;
+}
+
+console.log(stateHash(state));
+```
+
+完整示例输出双方保留起手牌后的回合和阶段，并将行动记录序列化为 JSON。它重新读取记录并回放这两次行动，逐步校验状态哈希。传入 `--json` 可将已验证的回放记录写到标准输出。
 
 ## 核心概念
 

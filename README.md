@@ -50,7 +50,27 @@ Run the complete [TypeScript example](examples/quickstart.ts) against the compil
 node examples/quickstart.ts
 ```
 
-It resolves the registered entities for two 40-card Ornn decks, supplies their `CardLookup`, and starts a Duel with strict admission. It queries the legal actions at setup, applies two keep-hand mulligans, prints the resulting turn and phase, and verifies a JSON round trip by replaying the actions and comparing state hashes. Pass `--json` to emit the verified replay artifact to stdout.
+This excerpt uses the full example's `setup` for two 40-card Ornn decks and strict Duel admission, its `cards` metadata, and its `lookupFrom` helper, which builds a `CardLookup` from that metadata.
+
+```ts
+import { createGame, getLegalActions, applyAction, mulberry32, stateHash } from "@riftbound/core";
+
+const rng = mulberry32(setup.seed);
+let state = createGame({ ...setup, cardLookup: lookupFrom(cards) }, rng);
+
+for (let seat = 0; seat < 2; seat++) {
+  const action = getLegalActions(state, state.priorityHolderId)
+    .find(candidate => candidate.type === "mulligan" && candidate.cardInstanceIds.length === 0);
+  if (!action) throw new Error("Expected a legal keep-hand action");
+  const result = applyAction(state, action, rng);
+  if (result.error || result.cancelled) throw new Error(result.error ?? result.cancellationReason);
+  state = result.state;
+}
+
+console.log(stateHash(state));
+```
+
+The full example prints the resulting turn and phase, then verifies a JSON round trip by replaying both keep-hand actions and comparing state hashes. Pass `--json` to emit the verified replay artifact to stdout.
 
 ## Core Concepts
 
