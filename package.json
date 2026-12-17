@@ -1,9 +1,10 @@
 {
   "name": "riftbound-engine",
   "version": "0.1.0",
+  "license": "MIT",
   "private": true,
   "type": "module",
-  "description": "An independent, deterministic rules engine for Riftbound TCG.",
+  "description": "An independent, unofficial, headless TypeScript rules engine for Riftbound TCG.",
   "keywords": [
     "riftbound",
     "riftbound-tcg",

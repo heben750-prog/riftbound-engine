@@ -1,9 +1,10 @@
 {
   "name": "@riftbound/core",
   "version": "0.1.0",
+  "license": "MIT",
   "private": true,
   "type": "module",
-  "description": "Deterministic Riftbound TCG rules engine core.",
+  "description": "Core of an independent, unofficial, headless TypeScript rules engine for Riftbound TCG.",
   "keywords": ["riftbound", "riftbound-tcg", "tcg", "rules-engine", "typescript", "deterministic", "replay"],
   "repository": {
     "type": "git",

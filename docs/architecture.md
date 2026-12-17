@@ -1,6 +1,8 @@
 # Architecture
 
-The `@riftbound/core` entry point registers built-in rules definitions and exports the game, action, observation and hashing APIs. The package builds to ESM JavaScript and TypeScript declarations.
+Riftbound Engine is an independent, unofficial, headless TypeScript rules engine. It is not affiliated with or endorsed by Riot Games.
+
+The `@riftbound/core` entry point registers built-in rules definitions and exports the game, action, observation and hashing APIs. The package builds to ESM JavaScript and TypeScript declarations. See the [API reference](api.md) for public call signatures.
 
 | Layer | Responsibility |
 | --- | --- |

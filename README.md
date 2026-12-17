@@ -4,7 +4,7 @@ English · [简体中文](README.zh-CN.md)
 
 ## Project Overview
 
-Riftbound Engine is an independent TypeScript rules engine for Riftbound TCG. It models a two-player Duel from setup through victory or concession. An application supplies two decks, card metadata and seeded randomness, then drives the game through the engine's action API.
+Riftbound Engine is an independent, unofficial, headless TypeScript rules engine for Riftbound TCG. It models a two-player Duel from setup through victory or concession. An application supplies two decks, card metadata and seeded randomness, then drives the game through the engine's action API.
 
 This source release is version `0.1.0` with rules profile `core-20261009`.
 
@@ -31,7 +31,7 @@ flowchart TD
   F --> H[Action result and events]
 ```
 
-See [Architecture](docs/architecture.md).
+See [Architecture](docs/architecture.md) and the [API reference](docs/api.md).
 
 ## Installation
 
@@ -110,8 +110,8 @@ See [Contributing](CONTRIBUTING.md) for the development and test workflow, and [
 
 ## License
 
-No license has been granted yet. Licensing is pending the Owner's decision.
+The original engine code is licensed under the [MIT License](LICENSE). Riftbound names, card text and related intellectual property remain the property of Riot Games and are not licensed by this project.
 
 ## Disclaimer
 
-Riftbound Engine is an independent, unofficial project. It has no affiliation with or endorsement from Riot Games. Riftbound and all related intellectual property are the property of Riot Games.
+Riftbound Engine is not affiliated with or endorsed by Riot Games.

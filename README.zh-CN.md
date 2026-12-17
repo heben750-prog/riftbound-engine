@@ -4,7 +4,7 @@
 
 ## 项目概览
 
-Riftbound Engine 是面向 Riftbound 集换式卡牌游戏的独立 TypeScript 规则引擎。它模拟双人对决从开局到获胜或认输的过程。接入应用提供双方牌组、卡牌元数据和带种子的随机数生成器，再通过引擎的行动接口推进对局。
+Riftbound Engine 是一款独立、非官方（unofficial）的无界面（headless）TypeScript 规则引擎，面向 Riftbound 集换式卡牌游戏。它模拟双人对决从开局到获胜或认输的过程。接入应用提供双方牌组、卡牌元数据和带种子的随机数生成器，再通过引擎的行动接口推进对局。
 
 本源码版本为 `0.1.0`，对应规则版本 `core-20261009`。
 
@@ -31,7 +31,7 @@ flowchart TD
   F --> H[行动结果与事件]
 ```
 
-详见[架构说明](docs/architecture.md)。
+详见[架构说明](docs/architecture.md)和 [API 参考（英文）](docs/api.md)。
 
 ## 安装
 
@@ -110,8 +110,8 @@ console.log(stateHash(state));
 
 ## 许可证
 
-目前尚未授予任何许可，许可事项有待项目所有者决定。
+仅引擎的原创代码采用 [MIT 许可证](LICENSE)。Riftbound 名称、卡牌文本及相关知识产权仍归 Riot Games 所有，不在本项目的授权范围内。
 
 ## 免责声明
 
-Riftbound Engine 是独立的非官方项目，与 Riot Games 无隶属关系，也未获其认可或背书。Riftbound 及其相关知识产权均归 Riot Games 所有。
+Riftbound Engine 与 Riot Games 无隶属关系，也未获其认可或背书。
